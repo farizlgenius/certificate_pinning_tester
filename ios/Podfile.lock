@@ -1,0 +1,33 @@
+PODS:
+  - Alamofire (4.9.1)
+  - CryptoSwift (1.8.4)
+  - Flutter (1.0.0)
+  - http_certificate_pinning (1.0.3):
+    - Alamofire (~> 4.7)
+    - CryptoSwift
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - http_certificate_pinning (from `.symlinks/plugins/http_certificate_pinning/ios`)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - CryptoSwift
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  http_certificate_pinning:
+    :path: ".symlinks/plugins/http_certificate_pinning/ios"
+
+SPEC CHECKSUMS:
+  Alamofire: 85e8a02c69d6020a0d734f6054870d7ecb75cf18
+  CryptoSwift: e64e11850ede528a02a0f3e768cec8e9d92ecb90
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  http_certificate_pinning: 23157eae20c5887e49372b3cbe7a1d5863eb9bad
+
+PODFILE CHECKSUM: 819463e6a0290f5a72f145ba7cde16e8b6ef0796
+
+COCOAPODS: 1.16.2
